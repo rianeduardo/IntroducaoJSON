@@ -1,0 +1,31 @@
+{
+  "professores" : [
+    {
+      "nome" : "Jorge",
+      "idade" : 36
+    },
+    {
+      "nome" : "Cesar",
+      "idade" : 45
+    },
+    {
+      "nome" : "Diogo",
+      "idade" : 40
+    }
+  ],
+
+  "alunos" : [
+    {
+      "nome" : "Rian",
+      "idade" : 16
+    },
+    {
+      "nome" : "Larissa",
+      "idade" : 16
+    },
+    {
+      "nome" : "Murilo",
+      "idade" : 16
+    }
+  ]
+}
